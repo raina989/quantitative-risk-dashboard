@@ -1,0 +1,12 @@
+.env*  
+__pycache__/  
+*.pyc  
+.DS_Store  
+ssl/  
+*.pem  
+*.key  
+venv/  
+.venv/  
+logs/  
+postgres_data/  
+redis_data/ 
